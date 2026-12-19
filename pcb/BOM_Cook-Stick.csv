@@ -1,0 +1,7 @@
+ID,Name,Designator,Footprint,Quantity,Manufacturer Part,Manufacturer,Supplier,Supplier Part,Link
+1,4P Gold Plated Spring Male Contact Power Charging Connector ,U1,JK1-643,1,JK1-643,HBXINTAO,Aliexpress,,https://aliexpress.com/item/1005005682570525.html
+2,SMF6.0A_C708002,D1,SOD-123FL_L2.8-W1.8-LS3.7-RD-1,1,SMF6.0A,FTR,LCSC,C708002,https://www.lcsc.com/product-detail/C708002.html
+3,ASMD1206-200,F1,F1206,1,ASMD1206-200,JDTfuse,LCSC,C135342,https://www.lcsc.com/product-detail/C135342.html
+4,TYPE-C-31-M-12,J2,USB-C_SMD-TYPE-C-31-M-12,1,TYPE-C-31-M-12,Korean Hroparts Elec,LCSC,C165948,https://www.lcsc.com/product-detail/C165948.html
+5,5.1k? 0402 Chip Resistor,"R1,R2",R0402,2,0402WGF5101TCE,UNI-ROYAL,LCSC,C25905,https://www.lcsc.com/product-detail/C25905.html
+6,TPD4E05U06DQAR_C138714,D2,USON-10_L2.5-W1.0-P0.50-BL,1,TPD4E05U06DQAR,TI,LCSC,C138714,https://www.lcsc.com/product-detail/C138714.html
